@@ -1,0 +1,49 @@
+{
+    "name": "ffmpeg-eac3",
+    "version": "1.0.0",
+    "description": "E-AC-3 (Dolby Digital Plus) decoder",
+    "filters": [
+        "eac3dec"
+    ],
+    "help": "This filter decodes E-AC-3 (Dolby Digital Plus), raw or from a demultiplexer, up to 7.1 channels, using a reduced FFmpeg build carrying this decoder only. The objects of Dolby Atmos are ignored: the channels they are carried in are played.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/ffmpeg-eac3",
+    "filter_source": {
+        "eac3dec": "dec_eac3.c"
+    },
+    "Format": [
+        "E-AC-3",
+        "Dolby Digital Plus"
+    ],
+    "extension": {
+        "eac3": "audio",
+        "ec3": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "under-review",
+        "note": "E-AC-3 is a public standard (ETSI TS 102 366 annex E); Dolby licenses it and owns the trademark, and no search of the patents still in force has been made",
+        "checked": "2026-12-26"
+    }
+}
